@@ -4,18 +4,22 @@ internal class Program
 {
     static void Main(string[] args)
     {
+        Book book = new Book();
         #region Q1,Q2,Q3
         //Add a private string password = "secret"; field to a Book class. Try to print it from Main (outside the class). What happens, and why?
-        Book book = new Book();
-        book.Title = "book";
-        // Console.WriteLine(book.password);
-        //compile-time error, private only access on the class that add in
-        Console.WriteLine(book.copiesInStock);
-        //it will print, you can access internal inside the project
-        Console.WriteLine(book.Title);
+        //book.Title = "book";
+        //// Console.WriteLine(book.password);
+        ////compile-time error, private only access on the class that add in
+        //Console.WriteLine(book.copiesInStock);
+        ////it will print, you can access internal inside the project
+        //Console.WriteLine(book.Title);
         //it will print, public in accessable from anywhere
         #endregion
-
+        #region Q4
+        book.Genre = Genre.Science;
+       
+        Console.WriteLine(book.Genre);
+        #endregion
     }
 }
 
