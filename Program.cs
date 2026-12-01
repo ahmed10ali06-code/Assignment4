@@ -35,13 +35,22 @@ internal class Program
         #endregion
         #region Q7
         //Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it.
-        Genre genre = Genre.Fiction;
-        string stringGenre =genre.ToString();
-        Console.WriteLine(stringGenre);
+        //Genre genre = Genre.Fiction;
+        //string stringGenre =genre.ToString();
+        //Console.WriteLine(stringGenre);
 
 
         #endregion
+        #region Q8
+        //Given string genreText = "Science";, convert it into a Genre value using Enum.Parse() and print the result.
+        string genreText = "Science";
+        Genre genre = Enum.Parse < Genre > (genreText);
+        Console.WriteLine(genre);
 
+
+
+
+        #endregion
     }
 }
 
