@@ -16,9 +16,14 @@ internal class Program
         //it will print, public in accessable from anywhere
         #endregion
         #region Q4
-        book.Genre = Genre.Science;
-       
-        Console.WriteLine(book.Genre);
+        //book.Genre = Genre.Science;
+
+        //Console.WriteLine(book.Genre);
+        #endregion
+        #region Q5
+        Console.WriteLine((int) Genre.Fiction);
+        Console.WriteLine((int) Genre.NonFiction);
+        Console.WriteLine((int) Genre.Science);
         #endregion
     }
 }
