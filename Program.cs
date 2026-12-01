@@ -1,4 +1,7 @@
-﻿namespace Assignment4;
+﻿using System.Threading.Channels;
+using Microsoft.VisualBasic;
+
+namespace Assignment4;
 
 internal class Program
 {
@@ -43,12 +46,26 @@ internal class Program
         #endregion
         #region Q8
         //Given string genreText = "Science";, convert it into a Genre value using Enum.Parse() and print the result.
-        string genreText = "Science";
-        Genre genre = Enum.Parse < Genre > (genreText);
-        Console.WriteLine(genre);
+        //string genreText = "Science";
+        //Genre genre = Enum.Parse < Genre > (genreText);
+        //Console.WriteLine(genre);
 
 
 
+
+        #endregion
+        #region Q9
+        //Given string genreText = "Mystery"; (not a valid Genre value), use Enum.TryParse() to attempt the conversion.Print "Unknown genre" if it fails.
+        string genreText = "Mystery";
+        Genre genre;
+        bool valid = Enum.TryParse(genreText, out genre);
+        if (!valid)
+        {
+            Console.WriteLine("Unknown genre");
+
+        }
+        else Console.WriteLine(genre);
+        
 
         #endregion
     }
